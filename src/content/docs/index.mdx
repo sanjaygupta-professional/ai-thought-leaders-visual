@@ -1,40 +1,34 @@
 ---
-title: Welcome to Starlight
-description: Get started building your docs site with Starlight.
-template: splash # Remove or comment out this line to display the site sidebar on this page.
+title: AI Thought Leaders Visual
+description: A visual knowledge base of the most important ideas in Artificial Intelligence.
+template: splash
 hero:
-  tagline: Congrats on setting up a new Starlight project!
+  tagline: Visualizing the future of intelligence.
   image:
     file: ../../assets/houston.webp
   actions:
-    - text: Example Guide
-      link: /guides/example/
+    - text: Start Reading
+      link: /anthropic/machines-of-loving-grace/overview/
       icon: right-arrow
-    - text: Read the Starlight docs
-      link: https://starlight.astro.build
-      icon: external
-      variant: minimal
+      variant: primary
 ---
 
 import { Card, CardGrid } from '@astrojs/starlight/components';
 
-## Next steps
+## Featured Thought Leaders
 
 <CardGrid stagger>
-	<Card title="Update content" icon="pencil">
-		Edit `src/content/docs/index.mdx` to see this page change.
+	<Card title="Dario Amodei" icon="pencil">
+		Deep dive into **"Machines of Loving Grace"**: A vision for how AI can cure disease, eliminate poverty, and strengthen democracy.
+        [Read Now](/anthropic/machines-of-loving-grace/overview/)
 	</Card>
-	<Card title="Change page layout" icon="document">
-		Delete `template: splash` in `src/content/docs/index.mdx` to display a
-		sidebar on this page.
+	<Card title="Andrej Karpathy" icon="add-document">
+		*Coming Soon*: **Software 2.0**, LLM OS, and the future of coding.
 	</Card>
-	<Card title="Add new content" icon="add-document">
-		Add Markdown or MDX files to `src/content/docs` to create new pages.
+	<Card title="Demis Hassabis" icon="setting">
+		*Coming Soon*: AlphaFold, Science as the ultimate AI application.
 	</Card>
-	<Card title="Configure your site" icon="setting">
-		Edit your `sidebar` and other config in `astro.config.mjs`.
-	</Card>
-	<Card title="Read the docs" icon="open-book">
-		Learn more in [the Starlight Docs](https://starlight.astro.build/).
+    <Card title="Sam Altman" icon="open-book">
+		*Coming Soon*: Moore's Law for Everything.
 	</Card>
 </CardGrid>
